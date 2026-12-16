@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: mailto:info@woky.dev
+    about: Please do not report security problems in a public issue. Email us instead.
+  - name: Woky website
+    url: https://woky.dev
+    about: Learn more about Woky.

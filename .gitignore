@@ -1,0 +1,18 @@
+# Installers are published as GitHub Release assets, never committed.
+*.dmg
+*.exe
+*.zip
+*.AppImage
+*.deb
+*.rpm
+*.msi
+SHA256SUMS.txt
+
+# Local build output folders (filled by `make dist` in the Woky repo)
+/mac/
+/win/
+/linux/
+/all/
+
+# macOS
+.DS_Store
